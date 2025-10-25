@@ -1,0 +1,222 @@
+@import './base.css';
+
+@import 'tailwindcss';
+
+@theme {
+  --color-primary: #206bc4;
+  --color-danger: #d63939;
+}
+
+@utility btn-primary {
+  @apply px-4 py-2 rounded text-white bg-primary hover:bg-primary/80 cursor-pointer;
+}
+
+@utility btn-danger {
+  @apply px-4 py-2 rounded text-white bg-danger hover:bg-danger/80 cursor-pointer;
+}
+
+@utility btn-outline-primary {
+  @apply px-4 py-2 rounded border border-primary text-primary bg-transparent
+         hover:bg-primary hover:text-white cursor-pointer;
+}
+
+@utility btn-outline-danger {
+  @apply px-4 py-2 rounded border border-danger text-danger bg-transparent
+         hover:bg-danger hover:text-white cursor-pointer;
+}
+
+@utility btn-sm {
+  @apply px-2 py-1 text-sm;
+}
+
+/* Custom scrollbar for webkit browsers */
+nav::-webkit-scrollbar {
+  width: 4px;
+}
+
+nav::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+nav::-webkit-scrollbar-thumb {
+  background: #e5e7eb;
+  border-radius: 2px;
+}
+
+nav::-webkit-scrollbar-thumb:hover {
+  background: #d1d5db;
+}
+
+/* Scrollbar styles */
+::-webkit-scrollbar {
+  width: 5px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f8f9fa;
+  /* Lighter track */
+}
+
+::-webkit-scrollbar-thumb {
+  background: #adb5bd;
+  /* Grey thumb */
+  border-radius: 2.5px;
+}
+
+input::placeholder {
+  font-weight: 400; /* bold */
+}
+
+.ant-input-affix-wrapper-lg {
+  border-radius: 4px !important;
+  font-size: 14px !important;
+}
+
+.ant-select-multiple.ant-select-lg .ant-select-selector,
+.ant-select-single.ant-select-lg .ant-select-selector,
+.ant-input-lg,
+.ant-picker-large,
+.ant-input-number-lg {
+  border-radius: 4px !important;
+}
+
+.ant-select-single.ant-select-lg .ant-select-selector {
+  font-size: 14px !important;
+}
+
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.hide-scrollbar {
+  -ms-overflow-style: none; /* IE and Edge */
+  scrollbar-width: none; /* Firefox */
+}
+
+.ant-page-header {
+  padding: 15px 24px !important;
+}
+
+.ant-btn {
+  border-radius: 4px !important;
+}
+
+.toolbox {
+  display: flex !important;
+  height: 38px !important;
+}
+
+.text-primary {
+  color: #185298;
+}
+
+.bg-primary {
+  background-color: #185298;
+}
+
+#loadingOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(0, 0, 0, 0.4); /* nền tối */
+  z-index: 9999;
+}
+
+#loading {
+  width: 48px;
+  height: 48px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  border: 3px solid;
+  border-color: #fff #fff transparent transparent;
+  box-sizing: border-box;
+  animation: rotation 1s linear infinite;
+}
+
+#loading::after,
+#loading::before {
+  content: '';
+  box-sizing: border-box;
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  margin: auto;
+  border: 3px solid;
+  border-color: transparent transparent #ff3d00 #ff3d00;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  animation: rotationBack 0.5s linear infinite;
+  transform-origin: center center;
+}
+
+#loading::before {
+  width: 32px;
+  height: 32px;
+  border-color: #fff #fff transparent transparent;
+  animation: rotation 1.5s linear infinite;
+}
+
+@keyframes rotation {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes rotationBack {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(-360deg);
+  }
+}
+
+.text-center {
+  text-align: center !important;
+}
+
+.ant-table-wrapper .ant-table th {
+  font-size: 12px !important;
+  text-transform: uppercase !important;
+}
+
+.ant-input-number-lg input.ant-input-number-input {
+  height: 34px !important;
+  font-size: 14px !important;
+}
+
+.ant-input {
+  border-radius: 4px !important;
+}
+
+.ant-select-multiple.ant-select-lg .ant-select-selection-item-remove {
+  display: flex !important;
+  font-size: 15px !important;
+}
+
+.ant-collapse {
+  border-radius: 0.25rem !important;
+}
+
+.ant-collapse > .ant-collapse-item:last-child > .ant-collapse-header,
+.ant-collapse-item:last-child {
+  border-radius: 0 0 4px 4px !important;
+}
+
+.ant-collapse > .ant-collapse-item > .ant-collapse-header {
+  align-items: center;
+}
+
+.ant-checkbox-wrapper {
+  line-height: 1 !important;
+}
